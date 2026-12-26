@@ -493,14 +493,6 @@ The successful execution of this project demonstrates:
 | Application Server | Apache Tomcat |
 | Deployment | Manual WAR deployment |
 
-## 8. Important Notes
-
-- The Jenkins job currently automates source code retrieval and Maven packaging.
-- Tomcat deployment is performed manually in this implementation.
-- Automatic GitHub webhook triggering is not configured in this project.
-- The generated WAR file is the build artifact.
-- The Jenkins workspace location may vary depending on the installation.
-
 ---
 
 **Project Summary:**
